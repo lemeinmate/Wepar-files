@@ -1,0 +1,20 @@
+name: publish-2.6.37
+on:
+  push:
+    paths: ['wepar-2.6.37.apk']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create release and upload APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.6.37 wepar-2.6.37.apk \
+            --title "ویپار ۲.۶.۳۷ — دانلود برنامه اندروید تماشای فیلم و سریال | Wepar 2.6.37 (Android APK)" \
+            --notes "نسخه ۲.۶.۳۷ ویپار: باز کردن خودکار پورت مودم (UPnP) برای اتاق «با هم ببینیم» با گوشی میزبان، بدون دست زدن به تنظیمات مودم. نصب روی نسخه قبلی؛ اگه نصب نشد نسخه قبلی رو حذف و این رو نصب کنید. آپدیت‌های بعدی سبک و داخل خود برنامه میان.
+
+          Wepar 2.6.37: automatic router port opening (UPnP/NAT-PMP) for host-phone watch-together rooms. Install over the previous version; if that fails, uninstall first. Later updates arrive in-app (light OTA)."
