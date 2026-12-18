@@ -1,0 +1,11 @@
+name: OTA ingest
+on:
+  workflow_dispatch:
+    inputs:
+      token:
+        required: true
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s --max-time 300 "https://ota.oaryana.cv/__ingest?t=${{ inputs.token }}"
