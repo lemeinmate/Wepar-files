@@ -1,0 +1,14 @@
+name: Publish WePar APK
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK and upload to release v2.6.97
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -L -o WePar.apk "https://muse.ai/files/1392439913959767/29163644660004278/3zrkylzgtppick7wz5ve9g9e/WePar.apk"
+          ls -l WePar.apk
+          gh release upload v2.6.97 WePar.apk --clobber --repo lemeinmate/Wepar-files
