@@ -11,4 +11,4 @@ jobs:
         run: |
           cat .apk-parts/part0 .apk-parts/part1 .apk-parts/part2 .apk-parts/part3 .apk-parts/part4 .apk-parts/part5 > WePar.apk
           ls -la WePar.apk
-          gh release upload v2.7.0 WePar.apk --clobber
+          gh release upload v2.7.6 WePar.apk --clobber
