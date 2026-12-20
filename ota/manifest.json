@@ -1,13 +1,13 @@
 {
-  "id": "361d44d2-4efb-417b-acaf-284292c9359e",
-  "createdAt": "2026-12-20T00:36:15.338Z",
+  "id": "8eda8c16-23db-4569-8077-5f3bb40b1b56",
+  "createdAt": "2026-12-20T05:23:10.391Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "0kJKOJ2CY8EAtHsR2trZDHWKGne1SUsDk95UjTXdyaM",
-    "key": "cac5e1ace509cf3baed505e34f1150cd",
+    "hash": "dJJpfIi-QY6c-EpbpZGK_4Bjel8xbLPSCFyRgITqa0w",
+    "key": "550e0f8c47522c8ecc8b2ab0e5854e04",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-3f8c1cb621f72dcd846282198b6e8b4b.hbc"
+    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-9c90d89c6985c0098a03697002322f16.hbc"
   },
   "assets": [
     {
