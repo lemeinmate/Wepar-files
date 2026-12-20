@@ -1,13 +1,13 @@
 {
-  "id": "78d8fb7e-807f-492e-b1d6-b83a6764501d",
-  "createdAt": "2026-12-20T20:44:46.729Z",
+  "id": "c0b47f87-8918-4220-9d6d-ebae108fdf00",
+  "createdAt": "2026-12-20T20:50:33.332Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "tFbQEu7c_Xt61MsWQD6DZiULOTI0QLE9hF7P0jiExwI",
-    "key": "af46644a9c14c941f42ed1ad1b99d272",
+    "hash": "vGt0tlVt1MJi644vN2acgOpqKES_EagWaGlx5Ajk4_Q",
+    "key": "dc5330df3332374c90b7bd3bd2e74dac",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-1612baf61065fa606e4b45dc8783a407.hbc"
+    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-ebc5227236c6d108c8d0f2ac9efe9ef6.hbc"
   },
   "assets": [
     {
@@ -205,6 +205,13 @@
       "contentType": "image/png",
       "fileExtension": ".png",
       "url": "https://wepar.vercel.app/ota/assets/1af84830c3e2c9a2c2f68a6ff45b5fe6"
+    },
+    {
+      "hash": "sPCFzYl42kjDlxVbB-wGn56PUQzBuVRq61m0uk6xrro",
+      "key": "f35fa660c79114d0fc7478b299326947",
+      "contentType": "image/webp",
+      "fileExtension": ".webp",
+      "url": "https://wepar.vercel.app/ota/assets/f35fa660c79114d0fc7478b299326947"
     },
     {
       "hash": "dXVnljbGnJsPXcUnjzzUnC8-Ii8HOqvfxZLtQkiKAs0",
