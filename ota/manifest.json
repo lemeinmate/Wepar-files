@@ -1,13 +1,13 @@
 {
-  "id": "a52d7186-cd7f-488a-ae28-b6c567b64e29",
-  "createdAt": "2026-12-22T18:40:10.317Z",
+  "id": "4bf7f778-55b7-4e08-a474-a8591ff9f2ca",
+  "createdAt": "2026-12-22T19:10:32.428Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "KHa4jVyBvGVYH0Mw_K-zT_L0Tqf5W4clJ9MAOKf0Cos",
-    "key": "468e7d23943bc1315fcdc235be703105",
+    "hash": "Rzi4kl58GZJ61Gz1Nnoot9CDXyHz4863cULB01l2Mn0",
+    "key": "0b166df50fd2ce6391c618798c53a3af",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-9f510d9de01808438c316595a303bef2.hbc"
+    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-9ce909704f26c08467319961af7f4390.hbc"
   },
   "assets": [
     {
@@ -207,6 +207,20 @@
       "url": "https://wepar.vercel.app/ota/assets/1af84830c3e2c9a2c2f68a6ff45b5fe6"
     },
     {
+      "hash": "sPCFzYl42kjDlxVbB-wGn56PUQzBuVRq61m0uk6xrro",
+      "key": "f35fa660c79114d0fc7478b299326947",
+      "contentType": "image/webp",
+      "fileExtension": ".webp",
+      "url": "https://wepar.vercel.app/ota/assets/f35fa660c79114d0fc7478b299326947"
+    },
+    {
+      "hash": "JFyX5WSAu1zYI-EbdONA4HHX6LjZpnJDBam0-Lk4xkA",
+      "key": "3842546c68ed39728fcf8feb77c1f959",
+      "contentType": "image/webp",
+      "fileExtension": ".webp",
+      "url": "https://wepar.vercel.app/ota/assets/3842546c68ed39728fcf8feb77c1f959"
+    },
+    {
       "hash": "dXVnljbGnJsPXcUnjzzUnC8-Ii8HOqvfxZLtQkiKAs0",
       "key": "07e824ef360e12fa9ac4830f62d0f1b5",
       "contentType": "image/png",
@@ -293,9 +307,10 @@
       },
       "updates": {
         "enabled": true,
-        "url": "https://wepar.vercel.app/ota/manifest.json",
+        "url": "https://ota.oaryana.cv/manifest.json",
         "checkAutomatically": "ON_LOAD",
-        "fallbackToCacheTimeout": 0
+        "fallbackToCacheTimeout": 0,
+        "disableAntiBrickingMeasures": true
       },
       "ios": {
         "bundleIdentifier": "com.vercelw2g.app",
