@@ -1,13 +1,13 @@
 {
-  "id": "07ee0b09-bfa7-45db-9452-3317b6532a88",
-  "createdAt": "2026-12-22T21:56:12.764Z",
+  "id": "1804e3dd-7ca9-4fd8-b3e5-9fcc143dd570",
+  "createdAt": "2026-12-23T08:18:44.142Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "MiEaz9jtpshgsLp2zX3kqRvffMbHP2jEIxs10bQIIik",
-    "key": "223e203b95b98a46102f45a4dbf70db8",
+    "hash": "4FDYPLW95LUhxYKW_d2ExkL27lml2RXG1vC17Kl1L-s",
+    "key": "c66606f53bc62c895151c2f89eb668a2",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-4d1b255960d624ee123510a54364addc.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-dcd5f49763999bd80188b5b3f9fe2c0b.hbc"
   },
   "assets": [
     {
@@ -457,7 +457,7 @@
         "./plugins/withDebugStamp.js"
       ],
       "extra": {
-        "githubRepo": "lemeinmate/Wepar",
+        "githubRepo": "lemeinmate/Wepar-files",
         "router": {
           "asyncRoutes": {
             "web": true
