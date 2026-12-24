@@ -1,13 +1,13 @@
 {
-  "id": "1804e3dd-7ca9-4fd8-b3e5-9fcc143dd570",
-  "createdAt": "2026-12-23T08:18:44.142Z",
+  "id": "fd1973e6-70e4-4492-839d-615886f271de",
+  "createdAt": "2026-12-24T03:15:28.005Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "4FDYPLW95LUhxYKW_d2ExkL27lml2RXG1vC17Kl1L-s",
-    "key": "c66606f53bc62c895151c2f89eb668a2",
+    "hash": "dh3KOEYYBU7gT2USAwDaZdnZb04v6V0XXCaylYea_WE",
+    "key": "b38a7c886868d64c279be7b170387839",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-dcd5f49763999bd80188b5b3f9fe2c0b.hbc"
+    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-f6f3bbf77fa9058a5186d0c033ed78d9.hbc"
   },
   "assets": [
     {
@@ -15,280 +15,280 @@
       "key": "0a328cd9c1afd0afe8e3b1ec5165b1b4",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4"
+      "url": "https://wepar.vercel.app/ota/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4"
     },
     {
       "hash": "i2Gkx-9w3JJ1PwSUl2SC9m_UFQ7CPfx3KrZeEDc6-lU",
       "key": "778ffc9fe8773a878e9c30a6304784de",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/778ffc9fe8773a878e9c30a6304784de"
+      "url": "https://wepar.vercel.app/ota/assets/778ffc9fe8773a878e9c30a6304784de"
     },
     {
       "hash": "kGZm3WiTRq2iMs42ia3vkHtCV_obWT8DY40rlJf2SIQ",
       "key": "c79c3606a1cf168006ad3979763c7e0c",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/c79c3606a1cf168006ad3979763c7e0c"
+      "url": "https://wepar.vercel.app/ota/assets/c79c3606a1cf168006ad3979763c7e0c"
     },
     {
       "hash": "_6fuRbdkBbpzkhSVAI99aMneY5X0tpQdsGNGX244IyA",
       "key": "02bc1fa7c0313217bde2d65ccbff40c9",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/02bc1fa7c0313217bde2d65ccbff40c9"
+      "url": "https://wepar.vercel.app/ota/assets/02bc1fa7c0313217bde2d65ccbff40c9"
     },
     {
       "hash": "hM9es7ICUPaeDkczvrTaX0F_BoKJKlrRteYlcHU8IbE",
       "key": "35ba0eaec5a4f5ed12ca16fabeae451d",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/35ba0eaec5a4f5ed12ca16fabeae451d"
+      "url": "https://wepar.vercel.app/ota/assets/35ba0eaec5a4f5ed12ca16fabeae451d"
     },
     {
       "hash": "yGu0he7mh-BsUA_EI09RpnhLRTDCrhHQx2SBEQvOMQU",
       "key": "3cd68ccdb8938e3711da2e8831b85493",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/3cd68ccdb8938e3711da2e8831b85493"
+      "url": "https://wepar.vercel.app/ota/assets/3cd68ccdb8938e3711da2e8831b85493"
     },
     {
       "hash": "0Dpc16Zu8QxRR5FvnVh4stCgpa1G9AWjHNmWfvqlWv0",
       "key": "61ca7e64b7d605716c57706cef640b9a",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/61ca7e64b7d605716c57706cef640b9a"
+      "url": "https://wepar.vercel.app/ota/assets/61ca7e64b7d605716c57706cef640b9a"
     },
     {
       "hash": "q1YT0s5w-mfFkm6DE1NmSUUZn8GV-m_nbF_jzsRS4xo",
       "key": "aff2c65b39a296d4f7e96d0f58169170",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/aff2c65b39a296d4f7e96d0f58169170"
+      "url": "https://wepar.vercel.app/ota/assets/aff2c65b39a296d4f7e96d0f58169170"
     },
     {
       "hash": "xOVOagp95jaqFTN4-8YupKQWlb_t-Af5Dfexj_1zP2c",
       "key": "d8e7601e3df962f83c62371ac14964d8",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/d8e7601e3df962f83c62371ac14964d8"
+      "url": "https://wepar.vercel.app/ota/assets/d8e7601e3df962f83c62371ac14964d8"
     },
     {
       "hash": "IyXFOnPlTEOMu8YN_92LUT1HG6QuL1ZxPvQEuV4Mofw",
       "key": "0747a1317bbe9c6fc340b889ef8ab3ae",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/0747a1317bbe9c6fc340b889ef8ab3ae"
+      "url": "https://wepar.vercel.app/ota/assets/0747a1317bbe9c6fc340b889ef8ab3ae"
     },
     {
       "hash": "sbwYEMoj4sOM12lxxDWR1yYWEGEkDYt5KwV1cZbdtSg",
       "key": "d84e297c3b3e49a614248143d53e40ca",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/d84e297c3b3e49a614248143d53e40ca"
+      "url": "https://wepar.vercel.app/ota/assets/d84e297c3b3e49a614248143d53e40ca"
     },
     {
       "hash": "y9-SE-VfZcSNB2rNhCO3ya7k8bgRAf9slaOMTNioZGE",
       "key": "1190ab078c57159f4245a328118fcd9a",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/1190ab078c57159f4245a328118fcd9a"
+      "url": "https://wepar.vercel.app/ota/assets/1190ab078c57159f4245a328118fcd9a"
     },
     {
       "hash": "0FydMNefRaeOVYWi5-xnxqBqiD3ZE34dUFnoyHszznY",
       "key": "78c625386b4d0690b421eb0fc78f7b9c",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/78c625386b4d0690b421eb0fc78f7b9c"
+      "url": "https://wepar.vercel.app/ota/assets/78c625386b4d0690b421eb0fc78f7b9c"
     },
     {
       "hash": "unIvskv_CkxS5lbN8gXerFxd-F5briv20wcTvVDG1fc",
       "key": "4403c6117ec30c859bc95d70ce4a71d3",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/4403c6117ec30c859bc95d70ce4a71d3"
+      "url": "https://wepar.vercel.app/ota/assets/4403c6117ec30c859bc95d70ce4a71d3"
     },
     {
       "hash": "UwD1C-NlnRfYzuho7E5sDT9OiZRP1YmdPCD2p2egRfU",
       "key": "069d99eb1fa6712c0b9034a58c6b57dd",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/069d99eb1fa6712c0b9034a58c6b57dd"
+      "url": "https://wepar.vercel.app/ota/assets/069d99eb1fa6712c0b9034a58c6b57dd"
     },
     {
       "hash": "bI8Rv9HH4idp3BNcFuzQ4FO7VVVNqIuWEdnPcdEhNvE",
       "key": "c3273c9e5321f20d1e42c2efae2578c4",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/c3273c9e5321f20d1e42c2efae2578c4"
+      "url": "https://wepar.vercel.app/ota/assets/c3273c9e5321f20d1e42c2efae2578c4"
     },
     {
       "hash": "XQdeDCh8T0RBtbXI_H6lzSfBG7YX7OoJdVlVvLGIkIM",
       "key": "286d67d3f74808a60a78d3ebf1a5fb57",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/286d67d3f74808a60a78d3ebf1a5fb57"
+      "url": "https://wepar.vercel.app/ota/assets/286d67d3f74808a60a78d3ebf1a5fb57"
     },
     {
       "hash": "wV7HKnTROVchGAgxPVw13rf3YGxtItvdzrAADU4FR60",
       "key": "d1ea1496f9057eb392d5bbf3732a61b7",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/d1ea1496f9057eb392d5bbf3732a61b7"
+      "url": "https://wepar.vercel.app/ota/assets/d1ea1496f9057eb392d5bbf3732a61b7"
     },
     {
       "hash": "5T8eafhi5ZX10RnAQoY_8qRE_kKZbSK7q4drMAc9D7o",
       "key": "98a4e3d00dbf5d65da99a69b38a7def2",
       "contentType": "application/octet-stream",
       "fileExtension": ".xml",
-      "url": "https://ota.oaryana.cv/assets/98a4e3d00dbf5d65da99a69b38a7def2"
+      "url": "https://wepar.vercel.app/ota/assets/98a4e3d00dbf5d65da99a69b38a7def2"
     },
     {
       "hash": "_aPxg66F5jvLznCnQnbqIgMyroQfdGw3CwsqtANVo1c",
       "key": "9b5cb09b4e669ed0f28f3b3f2871a0a5",
       "contentType": "application/octet-stream",
       "fileExtension": ".xml",
-      "url": "https://ota.oaryana.cv/assets/9b5cb09b4e669ed0f28f3b3f2871a0a5"
+      "url": "https://wepar.vercel.app/ota/assets/9b5cb09b4e669ed0f28f3b3f2871a0a5"
     },
     {
       "hash": "ppou21tsYLhDPVttI8afUgzNimAvP2DnmW5Ilxi8F1w",
       "key": "19eeb73b9593a38f8e9f418337fc7d10",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/19eeb73b9593a38f8e9f418337fc7d10"
+      "url": "https://wepar.vercel.app/ota/assets/19eeb73b9593a38f8e9f418337fc7d10"
     },
     {
       "hash": "J_TSKdRAklv3IS1d__pF1Zayx7O7KQXJa4ObIIGh2-s",
       "key": "ab19f4cbc543357183a20571f68380a3",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/ab19f4cbc543357183a20571f68380a3"
+      "url": "https://wepar.vercel.app/ota/assets/ab19f4cbc543357183a20571f68380a3"
     },
     {
       "hash": "cIp5z1YbiipIUM4CVFhNOlIxBGvgj7f630tu39sxF4s",
       "key": "d8b800c443b8972542883e0b9de2bdc6",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/d8b800c443b8972542883e0b9de2bdc6"
+      "url": "https://wepar.vercel.app/ota/assets/d8b800c443b8972542883e0b9de2bdc6"
     },
     {
       "hash": "rPaRlXo7zOfRlYVtzpilzxTc4QvqKKpcELNVDAeOI7U",
       "key": "412dd9275b6b48ad28f5e3d81bb1f626",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/412dd9275b6b48ad28f5e3d81bb1f626"
+      "url": "https://wepar.vercel.app/ota/assets/412dd9275b6b48ad28f5e3d81bb1f626"
     },
     {
       "hash": "beyjK1a5f6H6h_rNaZa0bMRRkKVTQA5_698dIJMJm1c",
       "key": "017bc6ba3fc25503e5eb5e53826d48a8",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/017bc6ba3fc25503e5eb5e53826d48a8"
+      "url": "https://wepar.vercel.app/ota/assets/017bc6ba3fc25503e5eb5e53826d48a8"
     },
     {
       "hash": "78edo8TJffsVcb_2IClYqwUpxaox6DkmAFeLPjWdFEc",
       "key": "20e71bdf79e3a97bf55fd9e164041578",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/20e71bdf79e3a97bf55fd9e164041578"
+      "url": "https://wepar.vercel.app/ota/assets/20e71bdf79e3a97bf55fd9e164041578"
     },
     {
       "hash": "nFaVldjZUE14RMBgm6s-CxLvnHhsP84OOBfGrKfS98s",
       "key": "f2e4b543b6a010979262d1719e4b0590",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/f2e4b543b6a010979262d1719e4b0590"
+      "url": "https://wepar.vercel.app/ota/assets/f2e4b543b6a010979262d1719e4b0590"
     },
     {
       "hash": "fvq5eKaqT0DAAVPCvf8v4lWOW-0SOSnEjrry0NbYTs0",
       "key": "1af84830c3e2c9a2c2f68a6ff45b5fe6",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/1af84830c3e2c9a2c2f68a6ff45b5fe6"
+      "url": "https://wepar.vercel.app/ota/assets/1af84830c3e2c9a2c2f68a6ff45b5fe6"
     },
     {
       "hash": "sPCFzYl42kjDlxVbB-wGn56PUQzBuVRq61m0uk6xrro",
       "key": "f35fa660c79114d0fc7478b299326947",
       "contentType": "image/webp",
       "fileExtension": ".webp",
-      "url": "https://ota.oaryana.cv/assets/f35fa660c79114d0fc7478b299326947"
+      "url": "https://wepar.vercel.app/ota/assets/f35fa660c79114d0fc7478b299326947"
     },
     {
       "hash": "JFyX5WSAu1zYI-EbdONA4HHX6LjZpnJDBam0-Lk4xkA",
       "key": "3842546c68ed39728fcf8feb77c1f959",
       "contentType": "image/webp",
       "fileExtension": ".webp",
-      "url": "https://ota.oaryana.cv/assets/3842546c68ed39728fcf8feb77c1f959"
+      "url": "https://wepar.vercel.app/ota/assets/3842546c68ed39728fcf8feb77c1f959"
     },
     {
       "hash": "dXVnljbGnJsPXcUnjzzUnC8-Ii8HOqvfxZLtQkiKAs0",
       "key": "07e824ef360e12fa9ac4830f62d0f1b5",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/07e824ef360e12fa9ac4830f62d0f1b5"
+      "url": "https://wepar.vercel.app/ota/assets/07e824ef360e12fa9ac4830f62d0f1b5"
     },
     {
       "hash": "seEBUDo_cVtCIm4LmmyzfNMzg7lFMmai0g9trDLu2nI",
       "key": "ea6f5ec9dba4c787b50132832f737c5f",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/ea6f5ec9dba4c787b50132832f737c5f"
+      "url": "https://wepar.vercel.app/ota/assets/ea6f5ec9dba4c787b50132832f737c5f"
     },
     {
       "hash": "hiW4vvyOtK3Roo7tt4aLFksmZiGe9Zc1VTIEvi7BrXk",
       "key": "5568c6a2cfcb6388c8c9f7153f445d9f",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/5568c6a2cfcb6388c8c9f7153f445d9f"
+      "url": "https://wepar.vercel.app/ota/assets/5568c6a2cfcb6388c8c9f7153f445d9f"
     },
     {
       "hash": "rqHrq1uC9RBxomrbapesp6cfIyy2kJdCAm91aJr83Cc",
       "key": "3bb1959c875171382f056b265ec4af6f",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/3bb1959c875171382f056b265ec4af6f"
+      "url": "https://wepar.vercel.app/ota/assets/3bb1959c875171382f056b265ec4af6f"
     },
     {
       "hash": "eD6YIblMcFqsSDseF5NVwR_2wyia9lo8qB-4q2rw5q0",
       "key": "7a0280385c796ed024e49ba0347fde11",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/7a0280385c796ed024e49ba0347fde11"
+      "url": "https://wepar.vercel.app/ota/assets/7a0280385c796ed024e49ba0347fde11"
     },
     {
       "hash": "2Q-OCQKtF6HMt8FrNMoSGZ26DS9xXWzkS1qADDJw_D8",
       "key": "d7353b7ac9825d7c8e12367177a035b7",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/d7353b7ac9825d7c8e12367177a035b7"
+      "url": "https://wepar.vercel.app/ota/assets/d7353b7ac9825d7c8e12367177a035b7"
     },
     {
       "hash": "aWJJosdLOf_e9V3k3ygJxbY50_-A1hjYFgoJXS_Unco",
       "key": "63d2e128b5b911ac9455e5204f36d45f",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/63d2e128b5b911ac9455e5204f36d45f"
+      "url": "https://wepar.vercel.app/ota/assets/63d2e128b5b911ac9455e5204f36d45f"
     },
     {
       "hash": "Z7WlJaZhtgeXH70_lqgbidOnaOdFNPyoTxisl-b6ty8",
       "key": "3a7ec93ba2306756b72cc0ef938c78bc",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/3a7ec93ba2306756b72cc0ef938c78bc"
+      "url": "https://wepar.vercel.app/ota/assets/3a7ec93ba2306756b72cc0ef938c78bc"
     },
     {
       "hash": "e4CAe8gx8UHeD33PaBZBK_DFSJaNVIxRVso4hzM5Dqk",
       "key": "793f1fe6a8e3f92c3d7ae501b440ecec",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/793f1fe6a8e3f92c3d7ae501b440ecec"
+      "url": "https://wepar.vercel.app/ota/assets/793f1fe6a8e3f92c3d7ae501b440ecec"
     },
     {
       "hash": "zreG2DupLzXpbvzYYjwoWNKI4MVDyHYbo1sQIJiUZPk",
       "key": "d0baab072a281cc351bdba6964bd343f",
       "contentType": "font/ttf",
       "fileExtension": ".ttf",
-      "url": "https://ota.oaryana.cv/assets/d0baab072a281cc351bdba6964bd343f"
+      "url": "https://wepar.vercel.app/ota/assets/d0baab072a281cc351bdba6964bd343f"
     }
   ],
   "metadata": {},
