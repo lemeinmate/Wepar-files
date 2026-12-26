@@ -1,13 +1,13 @@
 {
-  "id": "8016802c-6088-4196-acb7-ec9b297e42a4",
-  "createdAt": "2026-12-26T10:28:10.883Z",
+  "id": "3db08b4f-9167-44e7-9d2e-80f6584aec73",
+  "createdAt": "2026-12-26T13:12:56.683Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "lZ7VTFUB7VuOeuBwfLSrN_4AcETs0ZbAMxxnAS65izk",
-    "key": "b48c849b8d6532edbedea0891d278c83",
+    "hash": "x9WteporbxIeCATbNy_ZOHGyDf1uaeuoMihL0VAtwzs",
+    "key": "9b0faf3136ed080771fe46727a90ea3a",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-bf84aefbdbe09b1bcee41ad4a7dcf138.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-c012255ca8eb886bf1fb2632dd73bb79.hbc"
   },
   "assets": [
     {
