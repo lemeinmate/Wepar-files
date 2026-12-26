@@ -1,0 +1,18 @@
+name: Notify updates to Telegram
+on:
+  push:
+    paths:
+      - "ota/**"
+  release:
+    types: [published]
+  workflow_dispatch:
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Wepar update-notify endpoint
+        run: |
+          for i in 1 2 3; do
+            curl -s --max-time 30 "https://wepar.vercel.app/api/notify/updates" && break
+            sleep 10
+          done
