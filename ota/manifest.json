@@ -1,13 +1,13 @@
 {
-  "id": "c3079769-9780-434b-81bd-c287991138b2",
-  "createdAt": "2026-12-26T03:54:35.688Z",
+  "id": "8016802c-6088-4196-acb7-ec9b297e42a4",
+  "createdAt": "2026-12-26T10:28:10.883Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "0sYN6VJ_qABUMI05CDU8gKiA4jmkuaW2nKq5GkPjFaY",
-    "key": "4ae6d55916e33a63321edc286be1e09c",
+    "hash": "lZ7VTFUB7VuOeuBwfLSrN_4AcETs0ZbAMxxnAS65izk",
+    "key": "b48c849b8d6532edbedea0891d278c83",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-40fbddb7e008ee343e0e319d0b6566c0.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-bf84aefbdbe09b1bcee41ad4a7dcf138.hbc"
   },
   "assets": [
     {
@@ -193,18 +193,18 @@
       "url": "https://ota.oaryana.cv/assets/20e71bdf79e3a97bf55fd9e164041578"
     },
     {
-      "hash": "nFaVldjZUE14RMBgm6s-CxLvnHhsP84OOBfGrKfS98s",
-      "key": "f2e4b543b6a010979262d1719e4b0590",
+      "hash": "_c1bX4KtA24z2K0xBJkgE_2G5lyNYesmTrYmLS1bfBQ",
+      "key": "5509fbc5940b2252497e37f617aaa65e",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/f2e4b543b6a010979262d1719e4b0590"
+      "url": "https://ota.oaryana.cv/assets/5509fbc5940b2252497e37f617aaa65e"
     },
     {
-      "hash": "fvq5eKaqT0DAAVPCvf8v4lWOW-0SOSnEjrry0NbYTs0",
-      "key": "1af84830c3e2c9a2c2f68a6ff45b5fe6",
+      "hash": "epupGoefkwlxxp7GLwm0HUiSkL-0aSeJK_kG3BdzKck",
+      "key": "bc9ba981f1d798d844c6826cd760abc9",
       "contentType": "image/png",
       "fileExtension": ".png",
-      "url": "https://ota.oaryana.cv/assets/1af84830c3e2c9a2c2f68a6ff45b5fe6"
+      "url": "https://ota.oaryana.cv/assets/bc9ba981f1d798d844c6826cd760abc9"
     },
     {
       "hash": "sPCFzYl42kjDlxVbB-wGn56PUQzBuVRq61m0uk6xrro",
