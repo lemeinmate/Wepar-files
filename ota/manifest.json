@@ -1,13 +1,13 @@
 {
-  "id": "4bb17d69-185c-4097-a285-87e1a22f0241",
-  "createdAt": "2026-12-29T10:59:24.969Z",
+  "id": "102f6dcd-b65e-478e-aaf7-5e18ebd232f7",
+  "createdAt": "2026-12-29T12:40:12.096Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "q20m8jzqGLWgHRRK9GirGIRI-l0Tf1XbCVd3MnZjWq0",
-    "key": "0293b0d4785ef32542b5e6210a6192b8",
+    "hash": "ARwVy8EbgFIpUvZ7HvUTWgiVvGlzdP4CUYgqNSbLUQo",
+    "key": "b33209fc78a5e568361edb63945d6da8",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-3fc2267069751b53c9871770ff83fa00.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-080314fc84af43376c2228c0f99729a9.hbc"
   },
   "assets": [
     {
@@ -365,7 +365,7 @@
           "monochromeImage": "./assets/android-icon-monochrome.png"
         },
         "predictiveBackGestureEnabled": false,
-        "versionCode": 20800,
+        "versionCode": 20801,
         "blockedPermissions": [
           "android.permission.SYSTEM_ALERT_WINDOW",
           "android.permission.READ_EXTERNAL_STORAGE",
@@ -407,7 +407,7 @@
           "expo-video",
           {
             "supportsBackgroundPlayback": true,
-            "supportsPictureInPicture": true
+            "supportsPictureInPicture": false
           }
         ],
         [
