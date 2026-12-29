@@ -1,13 +1,13 @@
 {
-  "id": "3e50dd98-fa17-4853-9225-4b10fa94546d",
-  "createdAt": "2026-12-29T08:53:04.283Z",
+  "id": "4bb17d69-185c-4097-a285-87e1a22f0241",
+  "createdAt": "2026-12-29T10:59:24.969Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "UFFwljpLJsUp3xBnwXvTyPZuAyOnFT6xmKeU6JtFofM",
-    "key": "932bc12a763005fbe606462ad47f8d49",
+    "hash": "q20m8jzqGLWgHRRK9GirGIRI-l0Tf1XbCVd3MnZjWq0",
+    "key": "0293b0d4785ef32542b5e6210a6192b8",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-3a5bec04dbf436021dd4be5cc9501c0d.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-3fc2267069751b53c9871770ff83fa00.hbc"
   },
   "assets": [
     {
@@ -365,7 +365,7 @@
           "monochromeImage": "./assets/android-icon-monochrome.png"
         },
         "predictiveBackGestureEnabled": false,
-        "versionCode": 20706,
+        "versionCode": 20800,
         "blockedPermissions": [
           "android.permission.SYSTEM_ALERT_WINDOW",
           "android.permission.READ_EXTERNAL_STORAGE",
