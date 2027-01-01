@@ -1,13 +1,13 @@
 {
-  "id": "34346f56-c9be-40db-a831-f7bbe095b076",
-  "createdAt": "2026-12-31T21:55:45.878Z",
+  "id": "db292f64-a450-4c1f-842e-9d1df19d2509",
+  "createdAt": "2027-01-01T06:17:49.452Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "R1Npb-6Mx8IdPHZD9jCnbOqk6ifgBbzEHidt9NjKpO4",
-    "key": "529f84e9aa304e53b1586b40df77d398",
+    "hash": "mjUQSsORkeMnof0Gl3QXt4udiobEM61hA6Nu5iTXoF4",
+    "key": "fa48ec980e858a9354e1b8d0c9090e0d",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-bf5a00d3fb8cf1591790478aa16319ca.hbc"
+    "url": "https://ota.oaryana.cv/_expo/static/js/android/entry-aa5c37a6d1185408d6ac8750225303a3.hbc"
   },
   "assets": [
     {
@@ -477,8 +477,8 @@
       ]
     },
     "weparManual": {
-      "appVersion": "2.8.14",
-      "signature": "xbSqmPcT5cyGoFtAuq7HuYDChKjBl3+dhP9dEYOna7tDzZPO4hsy+fEOVWTEIplnXyZ+XdPx/+DwRGasR+u8Bw=="
+      "appVersion": "2.8.15",
+      "signature": "Wx5ZM0QaV7cCDjRCSqJNs2TjzTKxc95YslfKC1R0TmbSJag69sGHAbV77xMRrlReUjSj6GQaSA3vku98E1BaCA=="
     }
   }
 }
