@@ -1,13 +1,13 @@
 {
-  "id": "9b4a7b59-c60c-461e-ade0-7708ef49da1b",
-  "createdAt": "2027-01-02T05:58:46.714Z",
+  "id": "03e00257-92d0-47fd-813d-1ab437ad209e",
+  "createdAt": "2027-01-02T09:50:24.205Z",
   "runtimeVersion": "2.6.3",
   "launchAsset": {
-    "hash": "u1mFeIfkQ6XiJrcdZv-Y9fqFrCIaKZQqW0Ze8PBwVPY",
-    "key": "cef2ebc0c0a9495efa25d4dd04aab0b6",
+    "hash": "22PCj_nXeZPkKI7EMi7F5wAcMUFxoAgSEH1RVrm4ib4",
+    "key": "ee1e97eaec37948841f9e5be5319349a",
     "contentType": "application/javascript",
     "fileExtension": ".bundle",
-    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-966626fb2ba37aef953f8d2dccdb40a1.hbc"
+    "url": "https://wepar.vercel.app/ota/_expo/static/js/android/entry-d68ec18680f5d28c5d954a3b2bffab04.hbc"
   },
   "assets": [
     {
@@ -477,8 +477,8 @@
       ]
     },
     "weparManual": {
-      "appVersion": "2.8.24",
-      "signature": "K4YYS1xrTKXtMh5wHaz8nHMTEKm6rJFU4D+fp+NRKMbKrjd1EDvTcRqoDpw0ktIXp2tSHoGUUSQ/64x9Ji/HAg=="
+      "appVersion": "2.8.25",
+      "signature": "9cNVURXUuO1ol1J5SG1VRu1ryC8ZI3XrkP2CrTJH74cdQ8W7CJDZ1R40wpokEXMhkZ/KlIZWfnQsHCtGdvOnCg=="
     }
   }
 }
